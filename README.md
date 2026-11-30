@@ -1,71 +1,52 @@
 # Hi, I'm Wojciech Kołłątaj 👋
 
-**Linux · Networking · IT Support · IT Infrastructure · Security**
+**Linux · Networking · IT Support · Infrastructure · Security**
 
-I troubleshoot, maintain, and document Linux workstations and network infrastructure, with a practical focus on **network diagnostics, reliable operations, automation, access control, and recovery**. My projects combine a working ASUS-based home-lab gateway, a Fedora workstation, and isolated network/security experiments.
-
-I value **reproducible procedures and verifiable results**: changes are tested against explicit criteria, recovery steps are documented, and real-system observations are kept separate from experiments.
-
-**Hands-on skills demonstrated:** Linux troubleshooting and desktop support · TCP/IP, DNS and VPN diagnostics · Grafana/Loki monitoring and incident investigation · Bash/Python scripting · backup, restore and rollback procedures.
+I troubleshoot, maintain and document Linux workstations and network infrastructure. I focus on practical diagnostics, reliable operations, automation, access control and recovery, with explicit test criteria and rollback plans.
 
 ## Featured projects
 
-### [Advanced ASUS Edge Gateway & Zero-Trust Lab](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure)
+| Project | Problem and engineering work | Evidence |
+| --- | --- | --- |
+| [Advanced ASUS Edge Gateway & Zero-Trust Lab](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure) | Secure remote access, recursive DNS, firewall policy, centralized monitoring and controlled upgrades on ASUS TUF-AX5400 | [Guided tour](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/START-HERE.md) · [Current status](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/PROJECT-STATUS.md) |
+| [Fedora Workstation Setup](https://github.com/wojko6/fedora-workstation-setup) | Reproducible workstation configuration, troubleshooting, localization, desktop integration and disaster recovery | [Project status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md) · [Recovery](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/DISASTER-RECOVERY.md) |
+| [OPNsense + MikroTik Segmentation Lab](https://github.com/wojko6/OPNsense-MikroTik-Segmentation-Lab) | Routed network segmentation, stateful firewall rules, NAT, DHCP and restricted management in GNS3 | [Validation](https://github.com/wojko6/OPNsense-MikroTik-Segmentation-Lab/blob/main/docs/VALIDATION.md) |
 
-A working Home/SMB-style security-edge lab on an **ASUS TUF-AX5400** with Asuswrt-Merlin (GNUton). It is an engineering lab, not a high-availability or enterprise-certified appliance.
+### Selected results
 
-- **Networking and access control:** Tailscale remote access/exit node, restricted management paths, firewall policy, and controlled DNS routing.
-- **DNS operations:** Pi-hole, dnsmasq, Unbound **1.26.2** with DNSSEC validation, and DNS Guard v3.2 with documented recovery behavior and limitations.
-- **Monitoring and incident analysis:** syslog-ng, Alloy, Loki, Grafana, VictoriaMetrics, alerting, packet captures, and dated incident evidence on a separate Fedora host.
-- **November 20, 2026 reliability checkpoint:** cross-built Entware **syslog-ng 4.13.0-1** for ARMv7 and completed an attended ASUS upgrade from **4.12.0-3**, retaining custom configuration, old package, offline backups and an operator-reported stopped-state queue snapshot. The new service ran and one uniquely marked router message reached **Loki/Grafana**. **Downgrade/restore, disk-queue replay, reboot persistence, extended soak and full mTLS regression were not tested.** [Dated worklog](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/worklog/2026-11-20.md).
-- **Self-hosted services:** RouterCloud, a LAN/Tailscale-scoped file service with authentication, WebDAV, and backup/recovery workflows.
-- **Change safety:** shell/Python tooling, CI checks, isolated ARMv7/QEMU tests, reviewable deployments, backups, and rollback plans.
+- **ASUS Edge, November 20:** cross-built Entware syslog-ng 4.13.0-1 for ARMv7 and completed an attended 4.12.0-3 → 4.13.0-1 upgrade. The service ran with preserved configuration and a marked message reached Loki/Grafana. Downgrade, replay, reboot persistence, extended soak and full mTLS regression were not tested. [Engineering record](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/worklog/2026-11-20.md).
+- **Fedora:** controlled physical Fedora 44 → 45 migration, KDE/Wayland, version-aware localization and local AppBay/Krema integration. Fedora 44/GNOME remains the last accepted reproducible restore baseline; Fedora 45/KDE clean-room restore is HOLD. [Upgrade worklog](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/WORKLOG-2026-11-10.md) · [AppBay/Krema](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/kde-appbay-krema-launchpad-2026-11-11.md).
+- **Browser efficiency lab:** bounded hardware-decoding tests and memory measurements on Fedora, with remaining security/compatibility questions explicitly recorded. [November 28 evidence](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/labs/browsers/results/2026-11-28-brave-origin-efficiency.md).
+- **Network lab:** verified Internet connectivity for the downstream MikroTik network while access to the trusted management LAN was blocked as designed. [Test evidence](https://github.com/wojko6/OPNsense-MikroTik-Segmentation-Lab).
 
-**Explore:** [Start here](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/START-HERE.md) · [Project status and limits](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/PROJECT-STATUS.md) · [Unbound upgrade and incident report](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/case-studies/unbound-dnssec-autotrust-opkg-incident-2026-10-24.md)
+## Open-source contributions
 
-### [Fedora Workstation Setup](https://github.com/wojko6/fedora-workstation-setup)
+| Upstream project | Contribution | Status |
+| --- | --- | --- |
+| [Serein](https://github.com/ViceVerse-cz/Serein) | Polish Fluent catalog completion and refinement; 2,817/2,817 message IDs covered at the tested revision, 22,536 formatting cases passed in local validation | [Merged PR #1189](https://github.com/ViceVerse-cz/Serein/pull/1189) |
+| Serein | Two missing Polish favorite GIF search strings | [Merged PR #1236](https://github.com/ViceVerse-cz/Serein/pull/1236) |
+| [Helium](https://github.com/imputnet/helium) | Polish translation review suggestions, credited as co-author in the maintainer's review batch | [Merged PR #2529](https://github.com/imputnet/helium/pull/2529) · [credited commit](https://github.com/imputnet/helium/commit/d7482b6d2315a0a8e10ffeaf3d64e325b5eaf474) |
 
-Reproducible workstation configuration, security hardening, localization, verification, and recovery engineering.
-
-- **Running workstation (2026-11-11):** Fedora **45 / KDE Plasma 6.8.2 / Wayland**, NVIDIA **620.70.06 Open Kernel Module**, following a controlled Fedora 44 → 45 upgrade.
-- **Last accepted reproducible restore baseline (historical):** Fedora **44 / GNOME Shell 50.5 / Wayland**, with clean-room and physical-host verification. Fedora 45/KDE clean-room restoration and full desired-state promotion remain **HOLD**.
-- **Bounded post-upgrade checks:** boot and external display worked; a real S3 suspend/resume succeeded with one NVIDIA allocation warning. These observations do not establish long-term GPU/session stability or a validated bare-metal rollback.
-- **Security and administration:** SELinux, Secure Boot state auditing, NVIDIA module management, firewalld, systemd, Btrfs, and controlled Tailscale exposure.
-- **Restore and maintenance:** clean-room VM recovery tests, integrity checks, documented update/rollback procedures, and separate encrypted backup/isolated restore work.
-- **Localization and desktop integration:** version-aware Polish translations, source/resource auditing, runtime UI verification, and a locally fixed native Plasma AppBay grid launched from the Krema dock via a registered D-Bus widget action. The panel applet ID is installation-specific; this setup is not yet a portable restore artifact.
-
-**Explore:** [Workstation README](https://github.com/wojko6/fedora-workstation-setup) · [Current status and limits](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md) · [AppBay + Krema technical record](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/kde-appbay-krema-launchpad-2026-11-11.md) · [Recovery documentation](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/DISASTER-RECOVERY.md)
-
-### [OPNsense + MikroTik Segmentation Lab](https://github.com/wojko6/OPNsense-MikroTik-Segmentation-Lab)
-
-**Completed and validated GNS3 lab** combining an OPNsense perimeter firewall with MikroTik RouterOS CHR. It demonstrates routed network segments, stateful firewall rules, NAT, DHCP, restricted administration, and evidence-backed isolation of a downstream network from the trusted LAN.
+These are scoped contributions to upstream projects, not ownership of those applications. AI-assisted review is paired with documented validation and human acceptance where applicable.
 
 ## Current engineering labs
 
-These projects are **experimental, not production-deployed services**.
+Experimental work, not production deployments or standalone public source releases:
 
-### [Homelab Control Center — published V0.3 and gated follow-up labs](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/tree/main/experiments/fedora/homelab-control-center-v0.1)
-
-A manually launched, loopback-only dashboard with **read-only, fixed-query telemetry** from VictoriaMetrics and DNS Guard. V0.3 source is merged; later V0.14.x collection/history experiments remain in [separate Draft PRs](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/pull/338) and are **not** permanently deployed. Real measurements remain distinct from synthetic demonstrations.
-
-### [Local AI coding-agent security lab](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/worklog/2026-10-26.md)
-
-Testing **Ollama + Qwen3.5 4B + OpenCode** on Fedora with narrowly allowlisted reads/edits, host-controlled tools, rootless network-disabled Podman, SELinux, and independent semantic test gates. A bounded control run and one injected-input test each passed **16/16 semantic checks**; other trials exposed reliability failures. This is evidence from specific tests, **not** a claim of general prompt-injection resistance or autonomous production access. The separate [C.63 offline source modules were published](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/pull/347) with `MODEL_ACTION_AUTHORITY=NONE`; later C.64 proposals remain under separate Draft review.
-
-**November 2026 documentation checkpoint:** a controlled physical [Fedora 45 upgrade](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/WORKLOG-2026-11-10.md) was completed and is documented alongside a [KDE localization audit](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/kde-localization-audit-2026-11-10.md) and the [AppBay/Krema integration](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/kde-appbay-krema-launchpad-2026-11-11.md). The accepted Fedora 44/GNOME restore evidence remains historical; **Fedora 45/KDE full reproducibility is not yet certified**.
+- **Graphite Desktop / OpenXplorer:** shared desktop design, Rust/GTK4 file-manager localization and context-menu refinement, staged KDE integration. The November 30 LAB checkpoint reports 2,922 audited Polish keys, 8/8 bounded operator GUI acceptance and 17/17 packaging checks using stubs. Real private-bus integration, portals and migration remain unverified. [Draft engineering record](https://github.com/wojko6/fedora-workstation-setup/pull/77). Finder remains the current default.
+- **[Homelab Control Center](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/tree/main/experiments/fedora/homelab-control-center-v0.1):** manually launched, loopback-only read-only telemetry dashboard. V0.3 source merged; later experiments remain [draft](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/pull/338), not permanently deployed.
+- **[Local AI coding-agent security lab](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/worklog/2026-10-26.md):** Ollama/Qwen, allowlisted host tools, isolated Podman, SELinux and independent semantic test gates. Bounded control and injected-input tests passed 16/16 each; other trials exposed reliability issues. [C.63 source record](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/pull/347), no model production-action authority.
 
 ## Technical toolkit
 
 - **Systems:** Fedora Linux, GNOME, KDE Plasma, Wayland, systemd, SELinux, Secure Boot, Btrfs, Restic
 - **Networking:** TCP/IP, routing, DNS/DNSSEC, DHCP, NAT, iptables/nftables, Tailscale, OPNsense, MikroTik
-- **Observability and diagnostics:** Wireshark, tshark, tcpdump, syslog-ng, Grafana, Loki, Alloy, VictoriaMetrics, WebRTC telemetry
+- **Monitoring and diagnostics:** Wireshark, tshark, tcpdump, syslog-ng, Grafana, Loki, Alloy, VictoriaMetrics
 - **Automation and labs:** Bash, Python, Git, GitHub Actions, Podman, QEMU, GNS3, VirtualBox, VMware
 
-## What I'm interested in
+## Opportunities and contact
 
-I'm particularly interested in **IT Support / Help Desk, junior system or network administration, infrastructure operations, and entry-level security roles**. My strongest portfolio examples are hands-on troubleshooting, documentation, controlled changes, and diagnosing real systems rather than just configuring them once.
-
-## Contact
+I'm interested in **IT Support / Help Desk, junior system or network administration, infrastructure operations and entry-level security roles**. My portfolio emphasizes troubleshooting real systems, reproducible procedures, safe changes and clear evidence.
 
 - **GitHub:** [github.com/wojko6](https://github.com/wojko6)
 - **Email:** wojtekkotaj6@gmail.com
