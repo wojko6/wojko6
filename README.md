@@ -23,9 +23,12 @@ I troubleshoot, maintain and document Linux workstations and network infrastruct
 
 | Upstream project | Contribution | Status |
 | --- | --- | --- |
+| [KVitals](https://github.com/yassine20011/kvitals) | Polish localization and expanded internationalization coverage; 244 translated messages, including 60 new entries, across 9 source files | [Merged PR #136](https://github.com/yassine20011/kvitals/pull/136) — December 2, 2026; release availability not yet verified |
 | [Serein](https://github.com/ViceVerse-cz/Serein) | Polish Fluent catalog completion and refinement; 2,817/2,817 message IDs covered at the tested revision, 22,536 formatting cases passed in local validation | [Merged PR #1189](https://github.com/ViceVerse-cz/Serein/pull/1189) |
 | Serein | Two missing Polish favorite GIF search strings | [Merged PR #1236](https://github.com/ViceVerse-cz/Serein/pull/1236) |
 | [Helium](https://github.com/imputnet/helium) | Polish translation review suggestions, credited as co-author in the maintainer's review batch | [Merged PR #2529](https://github.com/imputnet/helium/pull/2529) · [credited commit](https://github.com/imputnet/helium/commit/d7482b6d2315a0a8e10ffeaf3d64e325b5eaf474) |
+
+**Selected accepted contributions:** 3 authored and merged pull requests and 1 credited co-authorship across 3 upstream projects.
 
 These are scoped contributions to upstream projects, not ownership of those applications. AI-assisted review is paired with documented validation and human acceptance where applicable.
 
