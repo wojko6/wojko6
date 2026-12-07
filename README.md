@@ -23,7 +23,7 @@ I troubleshoot, maintain and document Linux workstations and network infrastruct
 
 | Upstream project | Contribution | Status |
 | --- | --- | --- |
-| [KVitals](https://github.com/yassine20011/kvitals) | Polish localization and expanded internationalization coverage; 244 translated messages, including 60 new entries, across 9 source files | [Merged PR #136](https://github.com/yassine20011/kvitals/pull/136) — December 2, 2026; release availability not yet verified |
+| [KVitals](https://github.com/yassine20011/kvitals) | Polish localization and expanded internationalization coverage; 244 translated messages, including 60 new entries, across 9 source files | [Merged PR #136](https://github.com/yassine20011/kvitals/pull/136) — December 2, 2026; latest checked GitHub release v3.4.0 predates the merge; distribution availability remains unverified |
 | [Serein](https://github.com/ViceVerse-cz/Serein) | Polish Fluent catalog completion and refinement; 2,817/2,817 message IDs covered at the tested revision, 22,536 formatting cases passed in local validation | [Merged PR #1189](https://github.com/ViceVerse-cz/Serein/pull/1189) |
 | Serein | Two missing Polish favorite GIF search strings | [Merged PR #1236](https://github.com/ViceVerse-cz/Serein/pull/1236) |
 | [Helium](https://github.com/imputnet/helium) | Polish translation review suggestions, credited as co-author in the maintainer's review batch | [Merged PR #2529](https://github.com/imputnet/helium/pull/2529) · [credited commit](https://github.com/imputnet/helium/commit/d7482b6d2315a0a8e10ffeaf3d64e325b5eaf474) |
@@ -32,14 +32,14 @@ I troubleshoot, maintain and document Linux workstations and network infrastruct
 
 These are scoped contributions to upstream projects, not ownership of those applications. AI-assisted review is paired with documented validation and human acceptance where applicable.
 
-## Current engineering labs
+## Current engineering work and labs
 
-Experimental work, not production deployments or standalone public source releases:
+Bounded local acceptance and experimental work are distinguished from general production readiness and public source releases:
 
-- **Graphite Desktop / OpenXplorer:** shared desktop design, Rust/GTK4 file-manager localization and context-menu refinement, staged KDE integration. The November 30 LAB checkpoint reports 2,922 audited Polish keys, 8/8 bounded operator GUI acceptance and 17/17 packaging checks using stubs. Real private-bus integration, portals and migration remain unverified. [Dated engineering record](https://github.com/wojko6/fedora-workstation-setup/blob/5c9c7e2040c97a036a508e13ed9806488283790e/docs/WORKLOG-2026-11-30.md) · [Documentation PR #77](https://github.com/wojko6/fedora-workstation-setup/pull/77). Finder remains the current default.
+- **Graphite Desktop / OpenXplorer (December 7):** local Fedora r3 deployment and file-manager migration accepted within the operator-tested scope; maintenance mode. The laboratory matrix passed 160/160 before deployment, and later default-handler migration passed 5/5 bounded checks. Shared KDE bus, full regression and actual rollback launch remain unqualified. The earlier Finder experiment is discontinued. No general deployment or public source release is claimed.
 - **[Homelab Control Center](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/tree/main/experiments/fedora/homelab-control-center-v0.1):** manually launched, loopback-only read-only telemetry dashboard. V0.3 source merged; later experiments remain [draft](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/pull/338), not permanently deployed.
 - **[Local AI coding-agent security lab](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/worklog/2026-10-26.md):** Ollama/Qwen, allowlisted host tools, isolated Podman, SELinux and independent semantic test gates. Bounded control and injected-input tests passed 16/16 each; other trials exposed reliability issues. [C.63 source record](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/pull/347), no model production-action authority.
-- **ORCA + OpenCode local-agent lab (December 6):** integrated ORCA 1.4.292 and OpenCode 2.4.5 with a locally hosted Qwen 3.5 9B model through llama.cpp, then connected WordCraft MCP. Verified local agent execution, a real MCP command-catalog tool call, and read-only analysis of a synthetic DOCX document (headings, table and document metadata). Document editing/export, parallel agents and long-running stability remain untested. Experimental workstation lab; not a production deployment.
+- **ORCA + OpenCode local-agent lab (December 7):** local inference and WordCraft CLI/MCP document operations passed in bounded tests, including supervised editing and source preservation. A smaller tool catalog reduced initial context consumption; fast editing remained partial, exact output equivalence failed in that trial, and autonomous editing failed under resource pressure. A deterministic document adapter is under qualification. Runtime isolation remains partial, independent audit pending; production and deployment HOLD.
 
 ## Technical toolkit
 
