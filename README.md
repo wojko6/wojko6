@@ -21,16 +21,24 @@ I troubleshoot, maintain and document Linux workstations and network infrastruct
 
 ## Open-source contributions
 
-| Upstream project | Contribution | Status |
+**15 authored and merged pull requests across 5 upstream repositories, plus 1 credited co-authorship** (as of December 23, 2026).
+
+My upstream work focuses on internationalization, Polish localization, UI feedback, and scoped integration improvements.
+
+| Project | Contribution | Verified evidence |
 | --- | --- | --- |
-| [KVitals](https://github.com/yassine20011/kvitals) | Polish localization and expanded internationalization coverage; 244 translated messages, including 60 new entries, across 9 source files | [Merged PR #136](https://github.com/yassine20011/kvitals/pull/136) — December 2, 2026; latest checked GitHub release v3.4.0 predates the merge; distribution availability remains unverified |
-| [Serein](https://github.com/ViceVerse-cz/Serein) | Polish Fluent catalog completion and refinement; 2,817/2,817 message IDs covered at the tested revision, 22,536 formatting cases passed in local validation | [Merged PR #1189](https://github.com/ViceVerse-cz/Serein/pull/1189) |
-| Serein | Two missing Polish favorite GIF search strings | [Merged PR #1236](https://github.com/ViceVerse-cz/Serein/pull/1236) |
-| [Helium](https://github.com/imputnet/helium) | Polish translation review suggestions, credited as co-author in the maintainer's review batch | [Merged PR #2529](https://github.com/imputnet/helium/pull/2529) · [credited commit](https://github.com/imputnet/helium/commit/d7482b6d2315a0a8e10ffeaf3d64e325b5eaf474) |
+| [Serein](https://github.com/ViceVerse-cz/Serein) | Fluent localization, native tray and runtime settings, sign-in, slash commands, voice feedback, Polish calendar and date handling | 7 merged PRs: [#1189](https://github.com/ViceVerse-cz/Serein/pull/1189), [#1236](https://github.com/ViceVerse-cz/Serein/pull/1236), [#1530](https://github.com/ViceVerse-cz/Serein/pull/1530), [#1533](https://github.com/ViceVerse-cz/Serein/pull/1533), [#1581](https://github.com/ViceVerse-cz/Serein/pull/1581), [#1592](https://github.com/ViceVerse-cz/Serein/pull/1592), [#1596](https://github.com/ViceVerse-cz/Serein/pull/1596). Three credited in [nightly .141](https://github.com/ViceVerse-cz/Serein/releases/tag/v1.0.0-nightly.20261223.141) (pre-release). |
+| [Nexus Launcher](https://github.com/domsvoboda/nexus-launcher) | Polish and native UI localization, language-specific Xbox achievement caches, Microsoft sign-in locale | 4 merged PRs: [#745](https://github.com/domsvoboda/nexus-launcher/pull/745), [#775](https://github.com/domsvoboda/nexus-launcher/pull/775), [#777](https://github.com/domsvoboda/nexus-launcher/pull/777), [#784](https://github.com/domsvoboda/nexus-launcher/pull/784). [0.6.4 release credit](https://github.com/domsvoboda/nexus-launcher/releases/tag/native-v0.6.4) for achievements and sign-in; #784 merged to main after that release. |
+| [Nexus Backend](https://github.com/domsvoboda/nexus-backend) | Locale-aware support for Xbox achievement text and Microsoft sign-in | 2 merged PRs: [#58](https://github.com/domsvoboda/nexus-backend/pull/58), [#59](https://github.com/domsvoboda/nexus-backend/pull/59), included in [0.2.24](https://github.com/domsvoboda/nexus-backend/releases/tag/nexus-backend-v0.2.24). |
+| [Heronite](https://github.com/RafaelGoulartB/Heronite) | Comprehensive Polish localization | [Merged PR #651](https://github.com/RafaelGoulartB/Heronite/pull/651); shipped in [v2.3.0](https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.3.0) with contributor credit. |
+| [KVitals](https://github.com/yassine20011/kvitals) | Polish localization and broader i18n coverage; 244 translated messages, including 60 new entries, across 9 source files | [Merged PR #136](https://github.com/yassine20011/kvitals/pull/136); latest checked release v3.4.0 predates the merge; distribution availability remains unverified. |
+| [Helium](https://github.com/imputnet/helium) | Polish translation review; credited co-authorship | [Merged PR #2529](https://github.com/imputnet/helium/pull/2529) · [co-authored commit](https://github.com/imputnet/helium/commit/d7482b6d2315a0a8e10ffeaf3d64e325b5eaf474). |
 
-**Selected accepted contributions:** 3 authored and merged pull requests and 1 credited co-authorship across 3 upstream projects.
+[All authored and merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Awojko6+-user%3Awojko6&type=pullrequests)
 
-These are scoped contributions to upstream projects, not ownership of those applications. AI-assisted review is paired with documented validation and human acceptance where applicable.
+The original [Serein catalog validation](https://github.com/ViceVerse-cz/Serein/pull/1189) covered 2,817/2,817 message IDs and passed 22,536 formatting cases at the tested revision.
+
+Merge status, release availability and runtime validation are tracked separately. Contributions are scoped to the linked upstream work; application ownership is not implied. AI-assisted review is paired with documented validation and human acceptance where applicable.
 
 ## Current engineering work and labs
 
