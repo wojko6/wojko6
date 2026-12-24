@@ -43,7 +43,7 @@ Merge status, release availability and runtime validation are tracked separately
 
 ## Current engineering work and labs
 
-Bounded local acceptance and experimental work are distinguished from general production readiness and public source releases:
+These local tests and experiments do not establish general production readiness or a public source release.
 
 - **OpenXplorer (December 20):** Fedora R5 (2.1.6) is the recorded local installation, in maintenance. Cargo check/RPM/SRPM, launch and bounded visual acceptance were reported; full regression was not repeated, file operations and rollback are NOT_TESTED, source-to-package provenance remains HOLD. Upstream 2.1.10 is distinct from this local baseline. [Fedora project status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md).
 - **Historical OpenXplorer R4.2 (December 13):** local Fedora R4.2 RPM installation and bounded context-menu acceptance confirmed; maintenance mode. No general deployment or public source release is claimed. R4.2 rollback, Meta+E and pinned icon were not separately requalified. [Fedora project status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md).
