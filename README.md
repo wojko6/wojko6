@@ -21,7 +21,7 @@ I troubleshoot, maintain and document Linux workstations and network infrastruct
 
 ## Open-source contributions
 
-**20 authored and merged pull requests across 6 upstream repositories, plus 1 credited co-authorship** (as of December 23, 2026).
+**21 authored and merged pull requests across 6 upstream repositories, plus 1 credited co-authorship** (as of December 24, 2026).
 
 My upstream work focuses on internationalization, Polish localization, UI feedback, and scoped integration improvements.
 
@@ -32,7 +32,7 @@ My upstream work focuses on internationalization, Polish localization, UI feedba
 | [Nexus Backend](https://github.com/domsvoboda/nexus-backend) | Locale-aware support for Xbox achievement text and Microsoft sign-in | 2 merged PRs: [#58](https://github.com/domsvoboda/nexus-backend/pull/58), [#59](https://github.com/domsvoboda/nexus-backend/pull/59), included in [0.2.24](https://github.com/domsvoboda/nexus-backend/releases/tag/nexus-backend-v0.2.24). |
 | [Heronite](https://github.com/RafaelGoulartB/Heronite) | Polish localization, clearer software and Scoop descriptions, and revised browser, font and GPU labels | 3 merged PRs: [#651](https://github.com/RafaelGoulartB/Heronite/pull/651), [#720](https://github.com/RafaelGoulartB/Heronite/pull/720), [#727](https://github.com/RafaelGoulartB/Heronite/pull/727). [v2.3.0](https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.3.0) credits the Polish translation. [v2.4.0](https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.4.0) includes #651 and predates #720 and #727. |
 | [OpenXplorer](https://github.com/AKolenda/openxplorer) | Added 18 Polish messages for archive, startup and related options, then 111 more entries to complete the Polish catalog at the reviewed revision | 2 merged PRs. [v2.1.9](https://github.com/AKolenda/openxplorer/releases/tag/v2.1.9) credits [#643](https://github.com/AKolenda/openxplorer/pull/643) and [v2.1.10](https://github.com/AKolenda/openxplorer/releases/tag/v2.1.10) credits [#645](https://github.com/AKolenda/openxplorer/pull/645). Both changes are in v2.1.10. |
-| [KVitals](https://github.com/yassine20011/kvitals) | Polish localization and broader i18n coverage; 244 translated messages, including 60 new entries, across 9 source files | [Merged PR #136](https://github.com/yassine20011/kvitals/pull/136); latest checked release v3.4.0 predates the merge; distribution availability remains unverified. |
+| [KVitals](https://github.com/yassine20011/kvitals) | Polish localization and broader i18n coverage; 244 translated messages, including 60 new entries, across 9 source files, followed by the Polish GPU memory (VRAM) threshold label (245 translated messages) | 2 merged PRs: [#136](https://github.com/yassine20011/kvitals/pull/136), [#141](https://github.com/yassine20011/kvitals/pull/141). Latest checked release [v3.4.0](https://github.com/yassine20011/kvitals/releases/tag/v3.4.0) predates both merges; distribution availability remains unverified. |
 | [Helium](https://github.com/imputnet/helium) | Polish translation review; credited co-authorship | [Merged PR #2529](https://github.com/imputnet/helium/pull/2529) · [co-authored commit](https://github.com/imputnet/helium/commit/d7482b6d2315a0a8e10ffeaf3d64e325b5eaf474). |
 
 [All authored and merged upstream PRs](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Awojko6+-user%3Awojko6&type=pullrequests)
